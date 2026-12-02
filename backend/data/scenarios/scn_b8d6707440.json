@@ -1,0 +1,679 @@
+{
+  "scenario_id": "scn_b8d6707440",
+  "created_at": "2026-12-02T09:57:54.903845+00:00",
+  "network_id": "ieee33",
+  "fault_config": {
+    "branch_id": "L12",
+    "from_bus": "12",
+    "to_bus": "13",
+    "fault_type": "LL",
+    "fault_phases": [
+      "B",
+      "C"
+    ],
+    "alpha": 0.5,
+    "fault_resistance_ohm": 1.5,
+    "fault_reactance_ohm": 0.2,
+    "duration_ms": 120,
+    "load_multiplier": 1.0
+  },
+  "fault_current_amps": 696.69,
+  "normal_observations": {
+    "network_id": "ieee33",
+    "sensor_buses_configured": [
+      "1",
+      "14",
+      "21",
+      "25",
+      "31",
+      "6"
+    ],
+    "sensor_buses_available": [
+      "1",
+      "14",
+      "21",
+      "25",
+      "31",
+      "6"
+    ],
+    "noise_pct": 0.0,
+    "missing_pct": 0.0,
+    "bus_measurements": {
+      "1": {
+        "bus_id": "1",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.997171,
+          "B": 0.997171,
+          "C": 0.997171
+        },
+        "v_angle_deg_phases": {
+          "A": -0.21,
+          "B": -120.21,
+          "C": 119.79
+        },
+        "v_min_pu": 0.997171,
+        "v_avg_pu": 0.997171
+      },
+      "6": {
+        "bus_id": "6",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.946666,
+          "B": 0.946666,
+          "C": 0.946666
+        },
+        "v_angle_deg_phases": {
+          "A": -0.075,
+          "B": -120.075,
+          "C": 119.925
+        },
+        "v_min_pu": 0.946666,
+        "v_avg_pu": 0.946666
+      },
+      "14": {
+        "bus_id": "14",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.91541,
+          "B": 0.91541,
+          "C": 0.91541
+        },
+        "v_angle_deg_phases": {
+          "A": -0.56,
+          "B": -120.56,
+          "C": 119.44
+        },
+        "v_min_pu": 0.91541,
+        "v_avg_pu": 0.91541
+      },
+      "21": {
+        "bus_id": "21",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.98937,
+          "B": 0.98937,
+          "C": 0.98937
+        },
+        "v_angle_deg_phases": {
+          "A": -0.293,
+          "B": -120.293,
+          "C": 119.707
+        },
+        "v_min_pu": 0.98937,
+        "v_avg_pu": 0.98937
+      },
+      "25": {
+        "bus_id": "25",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.966432,
+          "B": 0.966432,
+          "C": 0.966432
+        },
+        "v_angle_deg_phases": {
+          "A": -0.278,
+          "B": -120.278,
+          "C": 119.722
+        },
+        "v_min_pu": 0.966432,
+        "v_avg_pu": 0.966432
+      },
+      "31": {
+        "bus_id": "31",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.914691,
+          "B": 0.914691,
+          "C": 0.914691
+        },
+        "v_angle_deg_phases": {
+          "A": 0.204,
+          "B": -119.796,
+          "C": 120.204
+        },
+        "v_min_pu": 0.914691,
+        "v_avg_pu": 0.914691
+      }
+    },
+    "branch_measurements": {
+      "L1": {
+        "branch_id": "L1",
+        "from_bus": "1",
+        "to_bus": "2",
+        "i_amps_phases": {
+          "A": 211.028,
+          "B": 211.028,
+          "C": 211.028
+        },
+        "i_angle_deg_phases": {
+          "A": -32.07,
+          "B": -152.07,
+          "C": 87.93
+        },
+        "i_max_amps": 211.028
+      },
+      "L5": {
+        "branch_id": "L5",
+        "from_bus": "5",
+        "to_bus": "6",
+        "i_amps_phases": {
+          "A": 125.179,
+          "B": 125.179,
+          "C": 125.179
+        },
+        "i_angle_deg_phases": {
+          "A": -35.92,
+          "B": -155.92,
+          "C": 84.08
+        },
+        "i_max_amps": 125.179
+      },
+      "L6": {
+        "branch_id": "L6",
+        "from_bus": "6",
+        "to_bus": "7",
+        "i_amps_phases": {
+          "A": 58.577,
+          "B": 58.577,
+          "C": 58.577
+        },
+        "i_angle_deg_phases": {
+          "A": -25.81,
+          "B": -145.81,
+          "C": 94.19
+        },
+        "i_max_amps": 58.577
+      },
+      "L13": {
+        "branch_id": "L13",
+        "from_bus": "13",
+        "to_bus": "14",
+        "i_amps_phases": {
+          "A": 21.255,
+          "B": 21.255,
+          "C": 21.255
+        },
+        "i_angle_deg_phases": {
+          "A": -24.17,
+          "B": -144.17,
+          "C": 95.83
+        },
+        "i_max_amps": 21.255
+      },
+      "L14": {
+        "branch_id": "L14",
+        "from_bus": "14",
+        "to_bus": "15",
+        "i_amps_phases": {
+          "A": 14.237,
+          "B": 14.237,
+          "C": 14.237
+        },
+        "i_angle_deg_phases": {
+          "A": -19.11,
+          "B": -139.11,
+          "C": 100.89
+        },
+        "i_max_amps": 14.237
+      },
+      "L20": {
+        "branch_id": "L20",
+        "from_bus": "20",
+        "to_bus": "21",
+        "i_amps_phases": {
+          "A": 9.082,
+          "B": 9.082,
+          "C": 9.082
+        },
+        "i_angle_deg_phases": {
+          "A": -24.27,
+          "B": -144.27,
+          "C": 95.73
+        },
+        "i_max_amps": 9.082
+      },
+      "L21": {
+        "branch_id": "L21",
+        "from_bus": "21",
+        "to_bus": "22",
+        "i_amps_phases": {
+          "A": 4.543,
+          "B": 4.543,
+          "C": 4.543
+        },
+        "i_angle_deg_phases": {
+          "A": -24.28,
+          "B": -144.28,
+          "C": 95.72
+        },
+        "i_max_amps": 4.543
+      },
+      "L24": {
+        "branch_id": "L24",
+        "from_bus": "24",
+        "to_bus": "25",
+        "i_amps_phases": {
+          "A": 21.951,
+          "B": 21.951,
+          "C": 21.951
+        },
+        "i_angle_deg_phases": {
+          "A": -25.74,
+          "B": -145.74,
+          "C": 94.26
+        },
+        "i_max_amps": 21.951
+      },
+      "L25": {
+        "branch_id": "L25",
+        "from_bus": "6",
+        "to_bus": "26",
+        "i_amps_phases": {
+          "A": 65.567,
+          "B": 65.567,
+          "C": 65.567
+        },
+        "i_angle_deg_phases": {
+          "A": -45.75,
+          "B": -165.75,
+          "C": 74.25
+        },
+        "i_max_amps": 65.567
+      },
+      "L30": {
+        "branch_id": "L30",
+        "from_bus": "30",
+        "to_bus": "31",
+        "i_amps_phases": {
+          "A": 23.427,
+          "B": 23.427,
+          "C": 23.427
+        },
+        "i_angle_deg_phases": {
+          "A": -26.38,
+          "B": -146.38,
+          "C": 93.62
+        },
+        "i_max_amps": 23.427
+      },
+      "L31": {
+        "branch_id": "L31",
+        "from_bus": "31",
+        "to_bus": "32",
+        "i_amps_phases": {
+          "A": 15.179,
+          "B": 15.179,
+          "C": 15.179
+        },
+        "i_angle_deg_phases": {
+          "A": -27.23,
+          "B": -147.23,
+          "C": 92.77
+        },
+        "i_max_amps": 15.179
+      },
+      "T1": {
+        "branch_id": "T1",
+        "from_bus": "8",
+        "to_bus": "21",
+        "i_amps_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_angle_deg_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_max_amps": 0.0
+      },
+      "T5": {
+        "branch_id": "T5",
+        "from_bus": "25",
+        "to_bus": "29",
+        "i_amps_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_angle_deg_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_max_amps": 0.0
+      }
+    }
+  },
+  "fault_observations": {
+    "network_id": "ieee33",
+    "sensor_buses_configured": [
+      "1",
+      "14",
+      "21",
+      "25",
+      "31",
+      "6"
+    ],
+    "sensor_buses_available": [
+      "1",
+      "14",
+      "21",
+      "25",
+      "31",
+      "6"
+    ],
+    "noise_pct": 0.0,
+    "missing_pct": 0.0,
+    "bus_measurements": {
+      "1": {
+        "bus_id": "1",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.997301,
+          "B": 0.994085,
+          "C": 0.983407
+        },
+        "v_angle_deg_phases": {
+          "A": -0.202,
+          "B": -121.051,
+          "C": 119.445
+        },
+        "v_min_pu": 0.983407,
+        "v_avg_pu": 0.991598
+      },
+      "6": {
+        "bus_id": "6",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.959099,
+          "B": 0.735172,
+          "C": 0.725386
+        },
+        "v_angle_deg_phases": {
+          "A": -0.126,
+          "B": -128.778,
+          "C": 127.944
+        },
+        "v_min_pu": 0.725386,
+        "v_avg_pu": 0.806552
+      },
+      "14": {
+        "bus_id": "14",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.925902,
+          "B": 0.476944,
+          "C": 0.416182
+        },
+        "v_angle_deg_phases": {
+          "A": -0.596,
+          "B": -172.62,
+          "C": 170.596
+        },
+        "v_min_pu": 0.416182,
+        "v_avg_pu": 0.606343
+      },
+      "21": {
+        "bus_id": "21",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.990196,
+          "B": 0.97703,
+          "C": 0.967088
+        },
+        "v_angle_deg_phases": {
+          "A": -0.291,
+          "B": -121.311,
+          "C": 119.648
+        },
+        "v_min_pu": 0.967088,
+        "v_avg_pu": 0.978105
+      },
+      "25": {
+        "bus_id": "25",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.971409,
+          "B": 0.903733,
+          "C": 0.898932
+        },
+        "v_angle_deg_phases": {
+          "A": -0.291,
+          "B": -122.31,
+          "C": 121.285
+        },
+        "v_min_pu": 0.898932,
+        "v_avg_pu": 0.924691
+      },
+      "31": {
+        "bus_id": "31",
+        "base_kv_ln": 7.30925,
+        "v_pu_phases": {
+          "A": 0.93995,
+          "B": 0.687866,
+          "C": 0.677813
+        },
+        "v_angle_deg_phases": {
+          "A": 0.077,
+          "B": -127.511,
+          "C": 127.7
+        },
+        "v_min_pu": 0.677813,
+        "v_avg_pu": 0.768543
+      }
+    },
+    "branch_measurements": {
+      "L1": {
+        "branch_id": "L1",
+        "from_bus": "1",
+        "to_bus": "2",
+        "i_amps_phases": {
+          "A": 208.351,
+          "B": 875.604,
+          "C": 872.898
+        },
+        "i_angle_deg_phases": {
+          "A": -32.05,
+          "B": -132.33,
+          "C": 65.08
+        },
+        "i_max_amps": 875.604
+      },
+      "L5": {
+        "branch_id": "L5",
+        "from_bus": "5",
+        "to_bus": "6",
+        "i_amps_phases": {
+          "A": 122.829,
+          "B": 787.919,
+          "C": 794.129
+        },
+        "i_angle_deg_phases": {
+          "A": -35.93,
+          "B": -130.48,
+          "C": 61.77
+        },
+        "i_max_amps": 794.129
+      },
+      "L6": {
+        "branch_id": "L6",
+        "from_bus": "6",
+        "to_bus": "7",
+        "i_amps_phases": {
+          "A": 57.863,
+          "B": 725.397,
+          "C": 715.634
+        },
+        "i_angle_deg_phases": {
+          "A": -25.84,
+          "B": -125.84,
+          "C": 59.29
+        },
+        "i_max_amps": 725.397
+      },
+      "L13": {
+        "branch_id": "L13",
+        "from_bus": "13",
+        "to_bus": "14",
+        "i_amps_phases": {
+          "A": 21.022,
+          "B": 9.239,
+          "C": 8.062
+        },
+        "i_angle_deg_phases": {
+          "A": -24.22,
+          "B": 163.78,
+          "C": 147.01
+        },
+        "i_max_amps": 21.022
+      },
+      "L14": {
+        "branch_id": "L14",
+        "from_bus": "14",
+        "to_bus": "15",
+        "i_amps_phases": {
+          "A": 14.083,
+          "B": 6.175,
+          "C": 5.388
+        },
+        "i_angle_deg_phases": {
+          "A": -19.15,
+          "B": 168.88,
+          "C": 152.12
+        },
+        "i_max_amps": 14.083
+      },
+      "L20": {
+        "branch_id": "L20",
+        "from_bus": "20",
+        "to_bus": "21",
+        "i_amps_phases": {
+          "A": 9.075,
+          "B": 9.197,
+          "C": 9.292
+        },
+        "i_angle_deg_phases": {
+          "A": -24.26,
+          "B": -145.28,
+          "C": 95.67
+        },
+        "i_max_amps": 9.292
+      },
+      "L21": {
+        "branch_id": "L21",
+        "from_bus": "21",
+        "to_bus": "22",
+        "i_amps_phases": {
+          "A": 4.539,
+          "B": 4.6,
+          "C": 4.648
+        },
+        "i_angle_deg_phases": {
+          "A": -24.27,
+          "B": -145.29,
+          "C": 95.66
+        },
+        "i_max_amps": 4.648
+      },
+      "L24": {
+        "branch_id": "L24",
+        "from_bus": "24",
+        "to_bus": "25",
+        "i_amps_phases": {
+          "A": 21.839,
+          "B": 23.475,
+          "C": 23.6
+        },
+        "i_angle_deg_phases": {
+          "A": -25.75,
+          "B": -147.77,
+          "C": 95.82
+        },
+        "i_max_amps": 23.6
+      },
+      "L25": {
+        "branch_id": "L25",
+        "from_bus": "6",
+        "to_bus": "26",
+        "i_amps_phases": {
+          "A": 63.951,
+          "B": 83.948,
+          "C": 81.495
+        },
+        "i_angle_deg_phases": {
+          "A": -45.87,
+          "B": -173.74,
+          "C": 81.95
+        },
+        "i_max_amps": 83.948
+      },
+      "L30": {
+        "branch_id": "L30",
+        "from_bus": "30",
+        "to_bus": "31",
+        "i_amps_phases": {
+          "A": 22.792,
+          "B": 29.28,
+          "C": 28.304
+        },
+        "i_angle_deg_phases": {
+          "A": -26.5,
+          "B": -154.09,
+          "C": 101.09
+        },
+        "i_max_amps": 29.28
+      },
+      "L31": {
+        "branch_id": "L31",
+        "from_bus": "31",
+        "to_bus": "32",
+        "i_amps_phases": {
+          "A": 14.766,
+          "B": 18.929,
+          "C": 18.304
+        },
+        "i_angle_deg_phases": {
+          "A": -27.34,
+          "B": -154.94,
+          "C": 100.22
+        },
+        "i_max_amps": 18.929
+      },
+      "T1": {
+        "branch_id": "T1",
+        "from_bus": "8",
+        "to_bus": "21",
+        "i_amps_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_angle_deg_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_max_amps": 0.0
+      },
+      "T5": {
+        "branch_id": "T5",
+        "from_bus": "25",
+        "to_bus": "29",
+        "i_amps_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_angle_deg_phases": {
+          "A": null,
+          "B": null,
+          "C": null
+        },
+        "i_max_amps": 0.0
+      }
+    }
+  }
+}

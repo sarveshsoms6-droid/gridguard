@@ -1,0 +1,26 @@
+{
+  "simulation_id": "scn_b8d6707440",
+  "network_id": "ieee33",
+  "run_kind": "fault",
+  "timestamp": "2026-12-02T09:57:54.911450+00:00",
+  "load_multiplier": 1.0,
+  "sensor_buses": [
+    "1",
+    "14",
+    "21",
+    "25",
+    "31",
+    "6"
+  ],
+  "network_status": "WARNING",
+  "total_load_kw": 3714.944,
+  "total_loss_kw": 203.993,
+  "min_bus_voltage_pu": 0.909977,
+  "fault_type": "LL",
+  "fault_branch_id": "L12",
+  "estimated_branch_id": null,
+  "localization_error_km": null,
+  "has_prediction": false,
+  "has_critical_loads": false,
+  "has_resilience": false
+}

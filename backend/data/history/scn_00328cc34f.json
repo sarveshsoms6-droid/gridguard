@@ -1,0 +1,26 @@
+{
+  "simulation_id": "scn_00328cc34f",
+  "network_id": "ieee33",
+  "run_kind": "fault",
+  "timestamp": "2026-12-02T13:14:44.737040+00:00",
+  "load_multiplier": 1.0,
+  "sensor_buses": [
+    "1",
+    "14",
+    "21",
+    "25",
+    "31",
+    "6"
+  ],
+  "network_status": "WARNING",
+  "total_load_kw": 3714.944,
+  "total_loss_kw": 203.993,
+  "min_bus_voltage_pu": 0.909977,
+  "fault_type": "LG",
+  "fault_branch_id": "L6",
+  "estimated_branch_id": "L6",
+  "localization_error_km": 0.07114,
+  "has_prediction": false,
+  "has_critical_loads": false,
+  "has_resilience": false
+}

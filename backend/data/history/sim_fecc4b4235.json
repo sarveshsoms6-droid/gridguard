@@ -1,0 +1,19 @@
+{
+  "simulation_id": "sim_fecc4b4235",
+  "network_id": "ieee33",
+  "run_kind": "loadflow",
+  "timestamp": "2026-12-02T13:12:12.576995+00:00",
+  "load_multiplier": 1.0,
+  "sensor_buses": [],
+  "network_status": "WARNING",
+  "total_load_kw": 3714.944,
+  "total_loss_kw": 203.993,
+  "min_bus_voltage_pu": 0.909977,
+  "fault_type": null,
+  "fault_branch_id": null,
+  "estimated_branch_id": null,
+  "localization_error_km": null,
+  "has_prediction": false,
+  "has_critical_loads": false,
+  "has_resilience": false
+}

@@ -1,0 +1,345 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+  }
+
+  :root,
+  html.dark {
+    --bg-app: #060b14;
+    --bg-surface: #0d1726;
+    --bg-subsurface: #09111e;
+    --border-surface: #1b2d48;
+    --border-subsurface: #16263d;
+    --text-primary: #e2e8f0;
+    --rf-bg: #070e1a;
+    --rf-ctrl-bg: #0f1b2d;
+    --rf-ctrl-border: #1e314f;
+    --rf-ctrl-text: #94a3b8;
+    --rf-ctrl-hover-bg: #172842;
+    --rf-ctrl-hover-text: #38bdf8;
+    --rf-minimap-bg: #0a1322;
+  }
+
+  html.light {
+    --bg-app: #f1f5f9;
+    --bg-surface: #ffffff;
+    --bg-subsurface: #f8fafc;
+    --border-surface: #cbd5e1;
+    --border-subsurface: #dbe4f0;
+    --text-primary: #0f172a;
+    --rf-bg: #f8fafc;
+    --rf-ctrl-bg: #ffffff;
+    --rf-ctrl-border: #cbd5e1;
+    --rf-ctrl-text: #475569;
+    --rf-ctrl-hover-bg: #e2e8f0;
+    --rf-ctrl-hover-text: #0284c7;
+    --rf-minimap-bg: #ffffff;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* SCADA dark scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a1220;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e314f;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2b456e;
+}
+
+/* React Flow SCADA Overrides */
+.react-flow {
+  background-color: var(--rf-bg);
+}
+
+.react-flow__controls {
+  background: var(--rf-ctrl-bg);
+  border: 1px solid var(--rf-ctrl-border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.react-flow__controls-button {
+  background: var(--rf-ctrl-bg);
+  border-bottom: 1px solid var(--rf-ctrl-border);
+  color: var(--rf-ctrl-text);
+  fill: var(--rf-ctrl-text);
+}
+
+.react-flow__controls-button:hover {
+  background: var(--rf-ctrl-hover-bg);
+  color: var(--rf-ctrl-hover-text);
+  fill: var(--rf-ctrl-hover-text);
+}
+
+.react-flow__minimap {
+  background-color: var(--rf-minimap-bg);
+  border: 1px solid var(--rf-ctrl-border);
+  border-radius: 8px;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+.scada-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-surface);
+  border-radius: 10px;
+}
+
+.scada-subpanel {
+  background: var(--bg-subsurface);
+  border: 1px solid var(--border-subsurface);
+  border-radius: 8px;
+}
+
+html.light .scada-panel {
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+html.light .react-flow__controls {
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+html.light .react-flow__minimap {
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+html.dark select option {
+  background-color: #0d1726;
+  color: #e2e8f0;
+}
+
+html.light select option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+}
+
+html.light ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Light-mode semantic surface, border, and typography overrides */
+html.light .bg-\[\#060b14\] {
+  background-color: #f1f5f9;
+}
+
+html.light .bg-\[\#08101d\],
+html.light .bg-\[\#08111f\],
+html.light .bg-\[\#0d1726\],
+html.light .bg-\[\#0d1829\],
+html.light .bg-\[\#0e1a2d\] {
+  background-color: #ffffff;
+}
+
+html.light .bg-\[\#08101c\],
+html.light .bg-\[\#091220\],
+html.light .bg-\[\#0a1322\],
+html.light .bg-\[\#0a1526\],
+html.light .bg-\[\#0b1525\],
+html.light .bg-\[\#0d192b\],
+html.light .bg-\[\#0d1d2d\],
+html.light .bg-\[\#0e1b30\],
+html.light .bg-\[\#0f1f36\],
+html.light .bg-slate-900 {
+  background-color: #f8fafc;
+}
+
+html.light .bg-\[\#111e33\],
+html.light .bg-\[\#122138\],
+html.light .bg-\[\#13233c\],
+html.light .bg-\[\#132440\],
+html.light .bg-\[\#152845\],
+html.light .bg-\[\#162b4a\],
+html.light .bg-\[\#1a2f52\],
+html.light .bg-slate-800 {
+  background-color: #e2e8f0;
+}
+
+html.light .bg-slate-800\/80,
+html.light .bg-slate-800\/95 {
+  background-color: rgba(226, 232, 240, 0.92);
+}
+
+html.light .bg-slate-900\/60,
+html.light .bg-slate-900\/70 {
+  background-color: rgba(248, 250, 252, 0.88);
+}
+
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/95,
+html.light .bg-\[\#0a1526\]\/90,
+html.light .bg-\[\#0d192b\]\/95 {
+  background-color: rgba(255, 255, 255, 0.96);
+}
+
+html.light .bg-amber-950\/40 {
+  background-color: rgba(254, 243, 199, 0.72);
+}
+
+html.light .bg-blue-950\/30 {
+  background-color: rgba(219, 234, 254, 0.72);
+}
+
+html.light .bg-cyan-950\/40 {
+  background-color: rgba(207, 250, 254, 0.72);
+}
+
+html.light .bg-red-950\/50 {
+  background-color: rgba(254, 226, 226, 0.75);
+}
+
+html.light .hover\:bg-\[\#111e33\]:hover,
+html.light .hover\:bg-\[\#122138\]:hover,
+html.light .hover\:bg-\[\#132440\]:hover,
+html.light .hover\:bg-\[\#162b4a\]:hover,
+html.light .hover\:bg-\[\#1a2f52\]:hover,
+html.light .hover\:bg-slate-800:hover {
+  background-color: #e2e8f0;
+}
+
+html.light .border-\[\#182b47\],
+html.light .border-\[\#192b45\],
+html.light .border-\[\#1a2b46\],
+html.light .border-\[\#1a2c46\],
+html.light .border-\[\#1a2c48\],
+html.light .border-\[\#1d304d\],
+html.light .border-\[\#1d304e\],
+html.light .border-\[\#1d3456\],
+html.light .border-\[\#1e314f\],
+html.light .border-\[\#213554\],
+html.light .border-\[\#22385a\],
+html.light .border-\[\#22395b\],
+html.light .border-\[\#23385a\],
+html.light .border-\[\#24395a\],
+html.light .border-\[\#243d63\],
+html.light .border-\[\#253c5e\],
+html.light .border-slate-700,
+html.light .border-slate-700\/80,
+html.light .border-slate-800 {
+  border-color: #cbd5e1;
+}
+
+html.light .divide-\[\#15243b\] > :not(:last-child) {
+  border-color: #e2e8f0;
+}
+
+html.light .text-slate-100 {
+  color: #0f172a;
+}
+
+html.light .text-slate-200 {
+  color: #1e293b;
+}
+
+html.light .text-slate-300 {
+  color: #334155;
+}
+
+html.light .text-slate-400 {
+  color: #475569;
+}
+
+html.light .text-slate-500,
+html.light .text-slate-600 {
+  color: #64748b;
+}
+
+html.light .hover\:text-slate-100:hover,
+html.light .hover\:text-slate-300:hover,
+html.light .hover\:text-white:hover {
+  color: #0f172a;
+}
+
+html.light .text-cyan-100,
+html.light .text-cyan-200,
+html.light .text-cyan-300 {
+  color: #0e7490;
+}
+
+html.light .text-cyan-400,
+html.light .text-cyan-400\/90,
+html.light .hover\:text-cyan-300:hover,
+html.light .hover\:text-cyan-400:hover {
+  color: #0284c7;
+}
+
+html.light .text-blue-300,
+html.light .text-blue-400 {
+  color: #1d4ed8;
+}
+
+html.light .text-emerald-200,
+html.light .text-emerald-300,
+html.light .text-emerald-300\/90 {
+  color: #047857;
+}
+
+html.light .text-emerald-400 {
+  color: #059669;
+}
+
+html.light .text-amber-100,
+html.light .text-amber-200,
+html.light .text-amber-300 {
+  color: #b45309;
+}
+
+html.light .text-amber-400 {
+  color: #d97706;
+}
+
+html.light .text-red-100,
+html.light .text-red-200,
+html.light .text-red-300,
+html.light .text-red-300\/90 {
+  color: #b91c1c;
+}
+
+html.light .text-red-400 {
+  color: #dc2626;
+}
+
+html.light .text-purple-300 {
+  color: #6d28d9;
+}
