@@ -231,7 +231,7 @@ export function ScadaLayout({
   return (
     <div className="flex h-screen w-full overflow-hidden bg-[#060b14] text-slate-100">
       {/* Desktop Sidebar */}
-      <aside className="hidden w-60 shrink-0 lg:block">{sidebarContent}</aside>
+      <aside className="hidden w-64 shrink-0 lg:block">{sidebarContent}</aside>
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
@@ -247,26 +247,26 @@ export function ScadaLayout({
       {/* Main Column */}
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Top SCADA Header Bar */}
-        <header className="flex h-14 shrink-0 items-center justify-between border-b border-[#1a2b46] bg-[#08111f] px-4">
-          <div className="flex items-center gap-3">
+        <header className="flex min-h-14 shrink-0 items-center justify-between gap-3 border-b border-[#1a2b46] bg-[#08111f] px-4 py-2">
+          <div className="flex min-w-0 items-center gap-3">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
-              className="rounded-md p-1.5 text-slate-400 hover:bg-slate-800 hover:text-white lg:hidden"
+              className="shrink-0 rounded-md p-1.5 text-slate-400 hover:bg-slate-800 hover:text-white lg:hidden"
               aria-label="Open navigation"
             >
               <Menu className="h-5 w-5" />
             </button>
-            <div>
+            <div className="min-w-0">
               <div className="flex items-center gap-2">
-                <h1 className="text-sm font-semibold tracking-wide text-slate-100">
+                <h1 className="truncate text-sm font-semibold tracking-wide text-slate-100">
                   {routeMeta.title}
                 </h1>
-                <span className="hidden rounded border border-[#213554] bg-[#0e1a2d] px-2 py-0.5 font-mono-num text-[11px] text-cyan-300 sm:inline-block">
+                <span className="hidden shrink-0 rounded border border-[#213554] bg-[#0e1a2d] px-2 py-0.5 font-mono-num text-[11px] text-cyan-300 sm:inline-block">
                   {selectedNetwork?.name || selectedNetworkId.toUpperCase()}
                 </span>
               </div>
-              <div className="hidden text-[11px] text-slate-400 md:block">
+              <div className="hidden truncate text-[11px] text-slate-400 md:block">
                 {selectedNetwork
                   ? `${selectedNetwork.description} · Base ${selectedNetwork.base_kv_ll} kV L-L (${selectedNetwork.base_kv_ln.toFixed(3)} kV L-N)`
                   : 'Waiting for distribution network metadata...'}
@@ -274,7 +274,7 @@ export function ScadaLayout({
             </div>
           </div>
 
-          <div className="flex items-center gap-2 sm:gap-2.5">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
             <button
               type="button"
               onClick={() => handleSelectNav('guide')}
